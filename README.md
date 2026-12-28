@@ -15,6 +15,7 @@ brew install --cask u-ichi/tap/tolaria
 
 | Cask | Upstream | Notes |
 |------|----------|-------|
+| `recadio` | [recadio.com](https://recadio.com/) | Radio recorder (Sparkle appcast, auto-updates) |
 | `tolaria` | [refactoringhq/tolaria](https://github.com/refactoringhq/tolaria) | Desktop app for managing markdown knowledge bases (Tauri, aarch64 only) |
 
 ## Updating
